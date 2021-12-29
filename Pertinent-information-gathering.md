@@ -18,4 +18,10 @@ color sorting machine uses ARDUINO nano,TCS3200 COLOR SENSOR,SERVO MOTORS.
 ## WORKING PRICIPLE:
 Color sorter's working principle is according to the difference of the optical properties of the material, using photoelectric detection technology automatic to short the heterochromatic granule from raw material.
 
+## Color Sorting Machine Image
 
+![](https://circuitdigest.com/sites/default/files/projectimage_mic/DIY-Arduino-based-Color-Sorter-Machine-using-TCS3200-Color-Sensor%20_0.jpg)
+
+## 3D Image Of Color Sorting Machine
+
+![](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/3b676dc83203b6d4798a306bc4f52ac1/large.png)
