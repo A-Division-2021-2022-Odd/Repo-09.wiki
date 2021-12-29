@@ -25,3 +25,7 @@ Color sorter's working principle is according to the difference of the optical p
 ## 3D Image Of Color Sorting Machine
 
 ![](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/3b676dc83203b6d4798a306bc4f52ac1/large.png)
+
+## Mechanism 
+
+Source https://youtu.be/1qr6v4YTz38
