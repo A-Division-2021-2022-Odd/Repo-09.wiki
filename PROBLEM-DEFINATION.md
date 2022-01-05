@@ -14,6 +14,62 @@
 |11|Should the device be shiny|Yes|objective|
 |12|What should be the weight of the machine|It should be below 5kg|constraint|
 
+## 1.1 Identifying Client's Objectives:
+
+|Table 1: Objectives identified|
+|------------------------------|
+
+|Sl.No|   Objectives   |
+|-----|----------------|
+|1.|It should be semi-automatic|
+|2.|It should be fixed|
+|3.|It should be user friendly|
+|4.|It should be shiny|
+
+## Problem definition version 1.1:
+
+Design a model that should be semi-automatic, should be user friendly, fixed position and should be shiny.
+
+## 1.2 Identifying Clients's Constraints:
+
+|Table 2: Constraints identified|
+|-------------------------------|
+
+|Sl.No|   Constraints   |
+|-----|-----------------|
+|1.|The volume of the model should be 1ft*1ft|
+|2.|The budget of the model should be within 8000Rs|
+|3.|The model should be completed within 8 months|
+|4.|The weight of the model should be below 5kg|
+
+## Problem definition version 1.2:
+
+Design a model that should be semi-automatic, should be user friendly, fixed position and should be shiny, volume of the model should be 1ft*1ft, weight should be below 5kg, the budget of the model should be below 8000Rs and should be completed within 8 months.
+
+## 1.3 Identifying Client's Functions
+
+|Table 3: Functions identified|
+|-----------------------------|
+
+|Sl.No|   Functions   |
+|-----|---------------|
+|1.|attractive and decorated with lights|
+|2.|Selecting of colors: Green, Red, Pink, White, Black, yellow|
+|3.|sorting candies|
+|4.|Alarming the completion of sorting|
+
+## Problem definition version 1.3:
+
+Design a model that should be semi-automatic, Should be user friendly, Fixed position and should be shiny
+, Volume of the model should be 1ft*1ft, Weight should be below 5kg, The budget of the model should be below 8000Rs and should be completed within 8 months, Decorated with lights and attractive, selecting of colors: Green, Red, Pink, White, Black, Yellow, with candy sorting and alarming the completion of sorting.
+
+
+
+
+
+
+
+
 
 
 
