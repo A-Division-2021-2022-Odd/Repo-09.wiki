@@ -57,11 +57,14 @@ Design a model that should be semi-automatic, should be user friendly, fixed pos
 |2.|Selecting of colors: Green, Red, Pink, White, Black, yellow|
 |3.|sorting candies|
 |4.|Alarming the completion of sorting|
+|5.|Self cleaning|
+|6.|less weighted and feasible|
+|7.|operated by bluetooth|
 
 ## Problem definition version 1.3:
 
 Design a model that should be semi-automatic, Should be user friendly, Fixed position and should be shiny
-, Volume of the model should be 1ft*1ft, Weight should be below 5kg, The budget of the model should be below 8000Rs and should be completed within 8 months, Decorated with lights and attractive, selecting of colors: Green, Red, Pink, White, Black, Yellow, with candy sorting and alarming the completion of sorting.
+, Volume of the model should be 1ft*1ft, Weight should be below 5kg, The budget of the model should be below 8000Rs and should be completed within 8 months, Decorated with lights and attractive, selecting of colors: Green, Red, Pink, White, Black, Yellow, with candy sorting and alarming the completion of sorting, the model should be self cleaning, having less weighted and feasible and a bluetooth operated model.
 
 
 
